@@ -47,8 +47,12 @@ authRouter.post("/login", async (req, res) => {
 
     const token = await user.getJWT();
 
-    res.cookie("token", token, { expires: new Date(Date.now() + 8 * 3600000) });
-    res.json({ message: "user logged in succesfully", user });
+    res.cookie("token", token, {
+      expires: new Date(Date.now() + 8 * 3600000),
+      sameSite: "none",
+      secure: true,
+    });
+    res.json({ message: "user logged in successfully", user });
   } catch (err) {
     console.log(err);
     res.status(400).send("ERROR :" + err.message);
