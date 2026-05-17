@@ -28,7 +28,7 @@ app.use(
 app.use(cookieParser());
 app.use(
   cors({
-    origin: "*",
+    origin: "https://dev-tinder-topaz.vercel.app",
     credentials: true,
   }),
 );
