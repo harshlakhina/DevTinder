@@ -30,7 +30,7 @@ function Connections() {
   return (
     <div className="flex justify-center bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF] min-h-[90vh] py-5">
       {connections.length > 0 ? (
-        <div className="w-1/2 ">
+        <div className="w-full sm:w-1/2 mx-4">
           <ul className="list flex flex-col gap-5">
             <h1 className="text-center text-2xl font-bold bg-gradient-to-r from-[#7C4DFF] to-[#5B34F2] bg-clip-text text-transparent">
               Connections
@@ -44,7 +44,7 @@ function Connections() {
                   >
                     <div>
                       <img
-                        className="size-10 rounded-box bg-[#F3EEFF] border border-[#DCCFFF]"
+                        className=" h-10 w-10 xs:h-13 xs:w-13 rounded-full bg-[#F3EEFF] border border-[#DCCFFF]"
                         src={connection.photoUrl}
                       />
                     </div>
@@ -65,7 +65,7 @@ function Connections() {
                     )}
 
                     <Link to={"/chat/" + connection._id}>
-                      <button className="btn bg-gradient-to-r from-[#7C4DFF] to-[#5B34F2] hover:from-[#6C3CF0] hover:to-[#4F2BE0] shadow-md shadow-[#7C4DFF]/30 text-white">
+                      <button className="btn btn-sm bg-gradient-to-r from-[#7C4DFF] to-[#5B34F2] hover:from-[#6C3CF0] hover:to-[#4F2BE0] shadow-md shadow-[#7C4DFF]/30 text-white">
                         Chat
                       </button>
                     </Link>
@@ -75,10 +75,14 @@ function Connections() {
           </ul>
         </div>
       ) : (
-        <div className="flex flex-col items-center gap-2 justify-center text-black">
-          <h1 className="text-4xl font-bold">No Connections found</h1>
-          <p className="text-[18px]">You haven't connected with anyone yet.</p>
-          <p className="text-[15px]">
+        <div className="flex flex-col items-center gap-2 justify-center text-black mx-2">
+          <h1 className="text-2xl md:text-4xl font-bold">
+            No Connection Found
+          </h1>
+          <p className="text-[14px] md:text-[16px] text-center">
+            You haven't connected with anyone yet.
+          </p>
+          <p className="text-[13px]">
             Start Exploring and connect with awesome!
           </p>
 

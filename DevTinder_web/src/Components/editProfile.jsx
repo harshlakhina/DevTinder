@@ -85,11 +85,13 @@ function EditProfile() {
       {isToastActive && <Toast title="Edit Successfull!" />}
 
       <FormProvider {...methods}>
-        <div className="flex flex-col items-center bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF]">
-          <div className={`flex gap-20 my-2 ${isToastActive && "mt-20"}`}>
+        <div className="flex flex-col items-center bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF] py-5">
+          <div
+            className={`flex gap-20 my-2 ${isToastActive && "mt-20"} flex-wrap justify-center `}
+          >
             <form onSubmit={handleSubmit(onSubmit)}>
-              <div className="flex justify-center ">
-                <div className="card w-100  card-md shadow-sm">
+              <div className="flex justify-center w-72 sm:w-95 md:w-100 ">
+                <div className="card w-full shadow-sm">
                   <div className="card-body bg-white border border-[#ECE8FF] shadow-2xl shadow-[#7C4DFF]/10 rounded-xl">
                     <div className="flex gap-3 items-center">
                       <div className="bg-[#F3EEFF] h-9 w-9 rounded-full flex justify-center items-center">
@@ -268,7 +270,7 @@ function EditProfile() {
               </div>
             </form>
 
-            <div className="bg-gradient-to-br from-[#FFFFFF] to-[#F8F4FF] border border-[#ECE8FF] w-100 rounded-xl p-3 flex flex-col gap-2">
+            <div className="bg-gradient-to-br from-[#FFFFFF] to-[#F8F4FF] border border-[#ECE8FF]  rounded-xl p-3 flex flex-col gap-2 w-72 sm:w-95 md:w-100">
               <div className="h-1/2 flex flex-col gap-4">
                 <div className="text-[#05201b] flex gap-2 items-center">
                   <div className="bg-[#F3EEFF] h-8 w-8 rounded-lg flex flex-col items-center justify-center">
@@ -354,7 +356,7 @@ function EditProfile() {
             </div>
           </div>
           {isTipActive && (
-            <div className="card bg-white w-220 shadow-sm mb-3">
+            <div className="card bg-white w-220 shadow-sm mb-3 hidden lg:block">
               <div className=" flex justify-between p-4 ">
                 <div className="flex items-center gap-2">
                   <div className="bg-white h-10 w-9 mb-1 rounded-[5px] flex justify-center items-center border border-gray-300 ">
@@ -392,21 +394,3 @@ function EditProfile() {
 }
 
 export default EditProfile;
-
-<div className="flex gap-2 items-end w-full">
-  <div className="bg-[#2D7B6B] h-8 w-9 mb-1 rounded-[5px] flex justify-center items-center">
-    <Icon icon="material-symbols:docs" width={16} className="text-white" />
-  </div>
-  <fieldset className="fieldset p-0 w-full">
-    <p>About:</p>
-    <div className="flex input bg-[#202C2C] border-[#3E5A5A] border w-full">
-      <RHFTextArea
-        name="about"
-        placeholder="About"
-        className="outline-none w-full"
-      />
-    </div>
-    {/* {errors?.firstName &&
-                      handleFormErrors(errors?.firstName?.message)} */}
-  </fieldset>
-</div>;

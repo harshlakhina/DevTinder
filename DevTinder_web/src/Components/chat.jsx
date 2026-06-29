@@ -67,8 +67,8 @@ function Chart() {
   }, []);
 
   return (
-    <div className="flex justify-center bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF]">
-      <div className="w-1/2 max-h-116 min-h-116 my-4 relative overflow-hidden  backdrop-blur-md shadow-2xl shadow-black/40 ">
+    <div className="flex justify-center bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF] min-h-[80vh]">
+      <div className="w-full sm:w-1/2 mx-4 max-h-116 min-h-116 my-4 relative overflow-hidden  backdrop-blur-md shadow-2xl shadow-black/40 ">
         <div className="text-white bg-white border border-[#ECE8FF] shadow-2xl shadow-[#7C4DFF]/10  flex justify-center h-10 items-center gap-1">
           <Icon icon="mdi:chat-outline" className=" text-2xl text-[#7C4DFF]" />
           <p className="text-[#111827] font-bold text-xl">chat</p>
@@ -85,7 +85,7 @@ function Chart() {
                   <div className="chat-header text-[#111827]">
                     {msg.firstName + " " + msg.lastName}
                   </div>
-                  <div className="chat-bubble bg-[#7C4DFF] text-white break-all ">
+                  <div className="text-[10px] md:text-sm chat-bubble bg-[#7C4DFF] text-white break-all ">
                     {msg.text}
                   </div>
                 </div>

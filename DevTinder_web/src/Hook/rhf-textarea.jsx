@@ -10,9 +10,8 @@ function RHFTextArea({ name, placeholder, className, others }) {
         return (
           <textarea
             maxLength={150}
-            className="textarea textarea-md"
             placeholder={placeholder}
-            className={`placeholder:text-[#949caa] text-black ${className}`}
+            className={`textarea textarea-md placeholder:text-[#949caa] text-black ${className}`}
             {...field}
             {...others}
           />

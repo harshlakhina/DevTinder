@@ -48,7 +48,7 @@ function Requests() {
   return (
     <div className="flex justify-center bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF] min-h-[90vh] py-5">
       {ConnectionRequests.length > 0 ? (
-        <div className="w-1/2 ">
+        <div className="w-full md:w-1/2 mx-2">
           <ul className="list flex flex-col gap-5">
             <h1 className="text-center text-2xl font-bold bg-gradient-to-r from-[#7C4DFF] to-[#5B34F2] bg-clip-text text-transparent">
               Connections Requests
@@ -59,12 +59,20 @@ function Requests() {
                 const { firstName, lastName, photoUrl, about, age, gender } =
                   request.fromUserId;
                 return (
-                  <li className="list-row bg-white border border-[#ECE8FF] shadow-lg shadow-[#7C4DFF]/10 hover:shadow-2xl hover:scale-[1.01] rounded-xl " key={request._id}>
+                  <li
+                    className="list-row bg-white border border-[#ECE8FF] shadow-lg shadow-[#7C4DFF]/10 hover:shadow-2xl hover:scale-[1.01] rounded-xl "
+                    key={request._id}
+                  >
                     <div>
-                      <img className="size-10 rounded-box bg-[#F3EEFF] border border-[#DCCFFF]" src={photoUrl} />
+                      <img
+                        className="size-10 rounded-box bg-[#F3EEFF] border border-[#DCCFFF]"
+                        src={photoUrl}
+                      />
                     </div>
                     <div>
-                      <div className="text-[#111827]">{firstName + " " + lastName}</div>
+                      <div className="text-[#111827]">
+                        {firstName + " " + lastName}
+                      </div>
                       {age && gender && (
                         <div className="text-xs uppercase font-semibold opacity-60 text-[#6B7280]">
                           {age + "," + gender}
@@ -92,9 +100,9 @@ function Requests() {
           </ul>
         </div>
       ) : (
-        <div className="flex flex-col items-center gap-2 justify-center text-black">
-          <h1 className="text-4xl font-bold">No Requests Yet!</h1>
-          <p className="text-[16px]">
+        <div className="flex flex-col items-center gap-2 justify-center text-black mx-2">
+          <h1 className="text-2xl md:text-4xl font-bold">No Requests Yet!</h1>
+          <p className="text-[14px] md:text-[16px] text-center">
             You don't have any connection requests right now.
           </p>
           <p className="text-[13px]">Check back later for new ones.</p>
