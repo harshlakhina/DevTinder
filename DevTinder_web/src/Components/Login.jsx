@@ -57,7 +57,7 @@ function Login() {
       <form onSubmit={handleSubmit(onSubmit)}>
         <div className="flex justify-center items-center bg-[#f6f6f7] h-[90vh]">
           <div
-            className={`w-80 h-fit bg-white border border-[#ECE8FF] rounded-xl backdrop-blur-md  shadow-xl shadow-[#7C4DFF]/10`}
+            className={`w-65 md:w-70 lg:w-80 h-fit bg-white border border-[#ECE8FF] rounded-xl backdrop-blur-md  shadow-xl shadow-[#7C4DFF]/10`}
           >
             <div className="card-body">
               <h2 className="card-title justify-center text-[#111827] font-bold">

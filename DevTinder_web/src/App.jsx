@@ -12,6 +12,7 @@ import Success from "./Components/success";
 import Failure from "./Components/failure";
 import Chat from "./Components/chat";
 import SignUp from "./Components/sign-up";
+import Demo from "./demo.jsx";
 
 function App() {
   const router = createBrowserRouter([

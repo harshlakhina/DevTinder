@@ -19,13 +19,17 @@ function Premium() {
     window.location.href = res.data.session_url;
   }
   return (
-    <div className="bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF] h-[79vh] flex justify-center items-center">
+    <div className="bg-gradient-to-br from-[#F8F7FC] via-[#F3EEFF] to-[#EEE8FF] min-h-[79vh] flex justify-center items-center py-5">
       {payment ? (
-        <div className="flex gap-7 justify-center">
-          <div className="card w-96  rounded-3xl bg-white border-2 border-[#DCCFFF] shadow-xl shadow-[#7C4DFF]/10 hover:shadow-2xl hover:-translate-y-1 hover:shadow-[#c7b8f0] hover:transition-all duration-300">
+        <div className="flex gap-7 justify-center flex-wrap">
+          <div className="card w-72 xs:w-80 md:w-96  rounded-3xl bg-white border-2 border-[#DCCFFF] shadow-xl shadow-[#7C4DFF]/10 hover:shadow-2xl hover:-translate-y-1 hover:shadow-[#c7b8f0] hover:transition-all duration-300">
             <div className="card-body items-center">
-                <div className="bg-[#7C4DFF] h-12 w-12 rounded-full flex items-center justify-center">
-                <Icon icon="material-symbols-light:star-outline-rounded" width={40} className="text-white"/>
+              <div className="bg-[#7C4DFF] h-12 w-12 rounded-full flex items-center justify-center">
+                <Icon
+                  icon="material-symbols-light:star-outline-rounded"
+                  width={40}
+                  className="text-white"
+                />
               </div>
               <h2 className="card-title font-bold text-xl text-[#7C4DFF]">
                 Silver MemberShip
@@ -75,10 +79,14 @@ function Premium() {
             </div>
           </div>
 
-          <div className="card rounded-3xl bg-[#FCFBFF] border-2 border-[#DCCFFF] shadow-xl shadow-[#7C4DFF]/15 w-96 hover:-translate-y-1 hover:shadow-[#c7b8f0] hover:transition-all duration-300">
+          <div className="card w-72 xs:w-80  md:w-96 rounded-3xl bg-[#FCFBFF] border-2 border-[#DCCFFF] shadow-xl shadow-[#7C4DFF]/15  hover:-translate-y-1 hover:shadow-[#c7b8f0] hover:transition-all duration-300">
             <div className="card-body items-center">
               <div className="bg-[#7C4DFF] h-12 w-12 rounded-full flex items-center justify-center">
-                <Icon icon="material-symbols:crown-outline" width={25} className="text-white"/>
+                <Icon
+                  icon="material-symbols:crown-outline"
+                  width={25}
+                  className="text-white"
+                />
               </div>
               <h2 className="card-title font-bold text-xl text-[#7C4DFF]">
                 Gold MemberShip
